@@ -1,0 +1,139 @@
+{
+  "end": 2022,
+  "n": 164,
+  "counts": {
+    "Absolute decoupling": 35,
+    "Relative decoupling": 51,
+    "Coupled": 49,
+    "Economy flat or shrinking": 29
+  },
+  "persistence": {
+    "Absolute decoupling": {
+      "Absolute decoupling": 70.0,
+      "Relative decoupling": 17.0,
+      "Coupled": 3.0,
+      "Economy flat or shrinking": 10.0
+    },
+    "Relative decoupling": {
+      "Absolute decoupling": 11.0,
+      "Relative decoupling": 37.0,
+      "Coupled": 33.0,
+      "Economy flat or shrinking": 20.0
+    },
+    "Coupled": {
+      "Absolute decoupling": 3.0,
+      "Relative decoupling": 35.0,
+      "Coupled": 50.0,
+      "Economy flat or shrinking": 12.0
+    },
+    "Economy flat or shrinking": {
+      "Absolute decoupling": 38.0,
+      "Relative decoupling": 0.0,
+      "Coupled": 12.0,
+      "Economy flat or shrinking": 50.0
+    }
+  },
+  "persistence_n": 164,
+  "sensitivity": {
+    "5": {
+      "Absolute decoupling": 40,
+      "Relative decoupling": 34,
+      "Coupled": 39,
+      "Economy flat or shrinking": 51
+    },
+    "8": {
+      "Absolute decoupling": 36,
+      "Relative decoupling": 45,
+      "Coupled": 46,
+      "Economy flat or shrinking": 37
+    },
+    "10": {
+      "Absolute decoupling": 35,
+      "Relative decoupling": 51,
+      "Coupled": 49,
+      "Economy flat or shrinking": 29
+    },
+    "12": {
+      "Absolute decoupling": 36,
+      "Relative decoupling": 59,
+      "Coupled": 45,
+      "Economy flat or shrinking": 24
+    },
+    "15": {
+      "Absolute decoupling": 36,
+      "Relative decoupling": 66,
+      "Coupled": 44,
+      "Economy flat or shrinking": 18
+    }
+  },
+  "excl_2020_21_changed": 19,
+  "excl_2020_21_compared": 164,
+  "examples": [
+    {
+      "country": "Estonia",
+      "gdp_growth": 0.0326,
+      "co2_growth": -0.0751,
+      "category": "Absolute decoupling"
+    },
+    {
+      "country": "United Kingdom",
+      "gdp_growth": 0.0095,
+      "co2_growth": -0.0436,
+      "category": "Absolute decoupling"
+    },
+    {
+      "country": "Germany",
+      "gdp_growth": 0.011,
+      "co2_growth": -0.0274,
+      "category": "Absolute decoupling"
+    },
+    {
+      "country": "Japan",
+      "gdp_growth": 0.0025,
+      "co2_growth": -0.0274,
+      "category": "Economy flat or shrinking"
+    },
+    {
+      "country": "Brazil",
+      "gdp_growth": 0.0009,
+      "co2_growth": -0.0163,
+      "category": "Economy flat or shrinking"
+    },
+    {
+      "country": "United States",
+      "gdp_growth": 0.02,
+      "co2_growth": -0.0122,
+      "category": "Absolute decoupling"
+    },
+    {
+      "country": "Russia",
+      "gdp_growth": 0.0095,
+      "co2_growth": 0.003,
+      "category": "Relative decoupling"
+    },
+    {
+      "country": "China",
+      "gdp_growth": 0.059,
+      "co2_growth": 0.0178,
+      "category": "Relative decoupling"
+    },
+    {
+      "country": "India",
+      "gdp_growth": 0.0511,
+      "co2_growth": 0.0329,
+      "category": "Relative decoupling"
+    },
+    {
+      "country": "Indonesia",
+      "gdp_growth": 0.0392,
+      "co2_growth": 0.0414,
+      "category": "Coupled"
+    },
+    {
+      "country": "Vietnam",
+      "gdp_growth": 0.0594,
+      "co2_growth": 0.089,
+      "category": "Coupled"
+    }
+  ]
+}
